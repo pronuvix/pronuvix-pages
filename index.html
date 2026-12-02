@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pronuvix | Software and digital products</title>
+  <meta name="description" content="Discover Zelunvo, personal and family finance software designed for offline-first use."> 
+  <link rel="canonical" href="https://www.pronuvix.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pronuvix">
+  <meta property="og:title" content="Pronuvix | Software and digital products">
+  <meta property="og:description" content="Discover Zelunvo, personal and family finance software designed for offline-first use.">
+  <meta property="og:url" content="https://www.pronuvix.com/">
+  <meta property="og:image" content="https://www.pronuvix.com/assets/social-preview.png">
+  <meta property="og:image:alt" content="Pronuvix homepage introducing Zelunvo">
+  <style>
+    :root {
+      --paper: #f6faff;
+      --navy: #14284a;
+      --muted: #465974;
+      --line: #d3deec;
+      --hero-muted: #c8d8e9;
+      --mint: #69ddc5;
+      --gutter: clamp(1rem, 4vw, 2.5rem);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--navy);
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    header, main, footer {
+      max-width: 76rem;
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      gap: .375rem;
+      padding-block: clamp(1.25rem, 3vw, 2rem);
+    }
+
+    h1 { margin: 0; font-size: clamp(1.75rem, 1.5rem + .8vw, 2.25rem); line-height: 1.1; letter-spacing: -.04em; }
+    header p { margin: 0; color: var(--muted); font-size: .9375rem; }
+
+    .product-hero {
+      padding: clamp(1.25rem, 5vw, 4.5rem);
+      border: 1px solid var(--line);
+      border-radius: clamp(1rem, 3vw, 1.75rem);
+      background: var(--navy);
+      color: var(--paper);
+    }
+
+    .product-copy {
+      min-inline-size: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .product-name {
+      display: flex;
+      align-items: center;
+      gap: .625rem;
+      margin: 0 0 clamp(1rem, 2vw, 1.5rem);
+      color: var(--mint);
+      font-weight: 700;
+    }
+
+    .product-name::before {
+      content: "";
+      flex: none;
+      block-size: .75rem;
+      margin-inline-start: .25rem;
+      border-inline-start: 3px solid currentColor;
+      transform: skewX(-38deg);
+    }
+
+    h2 {
+      margin: 0;
+      max-inline-size: 17ch;
+      font-size: clamp(2rem, 1.25rem + 3.2vw, 4.125rem);
+      font-weight: 750;
+      line-height: 1.06;
+      letter-spacing: -.045em;
+      text-wrap: balance;
+    }
+
+    .product-qualifier {
+      display: block;
+      margin-block-start: .875rem;
+      color: var(--hero-muted);
+      font-size: clamp(1.125rem, .875rem + 1vw, 1.75rem);
+      font-weight: 500;
+      line-height: 1.35;
+      letter-spacing: -.015em;
+      text-wrap: pretty;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--navy);
+      text-underline-offset: .24em;
+    }
+
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+    .primary-action {
+      justify-content: center;
+      gap: .9rem;
+      max-inline-size: 100%;
+      min-height: 50px;
+      margin-block-start: clamp(1.5rem, 3vw, 2.25rem);
+      padding: .75rem 1.25rem;
+      border: 1px solid transparent;
+      border-radius: .75rem;
+      background: var(--mint);
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .primary-action::after {
+      content: "";
+      flex: none;
+      width: .44rem;
+      height: .44rem;
+      border: solid currentColor;
+      border-width: 1.5px 1.5px 0 0;
+      transform: rotate(45deg);
+    }
+
+    .primary-action:hover { background: #a0efde; }
+    .primary-action:focus-visible { outline-color: var(--paper); }
+
+    .hero-art { display: none; }
+
+    .secondary-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 1.5rem;
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    footer { padding-block: 1rem 1.5rem; color: var(--muted); font-size: .875rem; }
+    footer small { display: block; padding-block-start: 1rem; border-block-start: 1px solid var(--line); font-size: inherit; }
+
+    @media (max-width: 30rem) {
+      .primary-action { inline-size: 100%; }
+    }
+
+    @media (min-width: 32rem) {
+      header {
+        flex-direction: row;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: .5rem 1rem;
+      }
+
+      header p {
+        border-inline-start: 1px solid var(--line);
+        padding-inline-start: 1rem;
+      }
+    }
+
+    @media (min-width: 45rem) and (forced-colors: none) {
+      .product-hero {
+        display: grid;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        align-items: center;
+        gap: clamp(1.25rem, 3vw, 3rem);
+      }
+
+      .hero-art {
+        position: relative;
+        display: block;
+        align-self: stretch;
+        min-block-size: 15rem;
+      }
+
+      .hero-art::before, .hero-art::after {
+        content: "";
+        position: absolute;
+      }
+
+      .hero-art::before {
+        inset: 0;
+        background:
+          repeating-linear-gradient(90deg, rgb(105 221 197 / 16%) 0 1px, transparent 1px 2rem),
+          repeating-linear-gradient(0deg, rgb(105 221 197 / 16%) 0 1px, transparent 1px 2rem);
+        mask-image: radial-gradient(ellipse, #000 20%, transparent 72%);
+      }
+
+      .hero-art::after {
+        inset: 50% auto auto 50%;
+        inline-size: min(82%, 16rem);
+        aspect-ratio: 1;
+        transform: translate(-50%, -50%);
+        background: linear-gradient(45deg, rgb(105 221 197 / 22%), rgb(105 221 197 / 72%));
+        clip-path: polygon(0 100%, 100% 0, 100% 17%, 17% 100%);
+      }
+    }
+
+    @media (forced-colors: active) {
+      .product-hero { border-color: CanvasText; }
+      .primary-action { border-color: LinkText; }
+      a:focus-visible, .primary-action:focus-visible { outline-color: Highlight; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pronuvix</h1>
+    <p>Software and digital products</p>
+  </header>
+  <main>
+    <section class="product-hero" aria-labelledby="product-heading">
+      <div class="product-copy">
+        <p class="product-name">Zelunvo</p>
+        <h2 id="product-heading">Personal and family finance, <span class="product-qualifier">designed for offline-first use.</span></h2>
+        <a class="primary-action" href="https://zelunvo.com/">Discover Zelunvo</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </section>
+    <ul class="secondary-links" role="list">
+      <li><a href="https://pronuvix.github.io/zelunvo/privacy/en/">Privacy policy</a></li>
+      <li><a href="https://pronuvix.github.io/zelunvo/support/">Support</a></li>
+    </ul>
+  </main>
+  <footer><small>Pronuvix</small></footer>
+</body>
+</html>
