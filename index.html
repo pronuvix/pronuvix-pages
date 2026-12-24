@@ -13,7 +13,7 @@
   <meta property="og:description" content="Discover Zelunvo, personal and family finance software designed for offline-first use.">
   <meta property="og:url" content="https://www.pronuvix.com/">
   <meta property="og:image" content="https://www.pronuvix.com/assets/social-preview.png">
-  <meta property="og:image:alt" content="Pronuvix homepage introducing Zelunvo">
+  <meta property="og:image:alt" content="Pronuvix Ascender logo and Zelunvo, personal and family finance software">
   <style>
     :root {
       --paper: #f6faff;
@@ -46,7 +46,23 @@
       padding-block: clamp(1.25rem, 3vw, 2rem);
     }
 
-    h1 { margin: 0; font-size: clamp(1.75rem, 1.5rem + .8vw, 2.25rem); line-height: 1.1; letter-spacing: -.04em; }
+    h1 { margin: 0; max-inline-size: 100%; }
+    .wordmark {
+      display: block;
+      inline-size: clamp(150px, 22vw, 225px);
+      max-inline-size: 100%;
+      block-size: auto;
+      color: var(--navy);
+      fill: #007d73;
+    }
+    .visually-hidden {
+      position: absolute;
+      inline-size: 1px;
+      block-size: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
     header p { margin: 0; color: var(--muted); font-size: .9375rem; }
 
     .product-hero {
@@ -160,7 +176,7 @@
     @media (min-width: 32rem) {
       header {
         flex-direction: row;
-        align-items: baseline;
+        align-items: center;
         flex-wrap: wrap;
         gap: .5rem 1rem;
       }
@@ -209,7 +225,16 @@
       }
     }
 
+    @media (prefers-color-scheme: dark) {
+      :root { --muted: #c8d8e9; --line: #465974; }
+      body { background: var(--navy); color: var(--paper); }
+      .wordmark { color: var(--paper); fill: var(--mint); }
+      .product-hero { background: #1b3658; }
+      .secondary-links a { color: var(--paper); }
+    }
+
     @media (forced-colors: active) {
+      .wordmark { color: CanvasText; fill: CanvasText; }
       .product-hero { border-color: CanvasText; }
       .primary-action { border-color: LinkText; }
       a:focus-visible, .primary-action:focus-visible { outline-color: Highlight; }
@@ -218,7 +243,28 @@
 </head>
 <body>
   <header>
-    <h1>Pronuvix</h1>
+    <h1>
+      <span class="visually-hidden">Pronuvix</span>
+      <svg class="wordmark" xmlns="http://www.w3.org/2000/svg" width="150" height="32" viewBox="0 0 150 32" aria-hidden="true" focusable="false">
+        <defs>
+          <g id="ascender-lettering" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 23V7h5.5a4.5 4.5 0 0 1 0 9H2"/>
+            <path d="M16.5 23V12m0 4c0-3 2-4 5-4"/>
+            <path d="M25 17.5c0-3.4 2.2-5.5 5.3-5.5s5.2 2.1 5.2 5.5-2.1 5.5-5.2 5.5-5.3-2.1-5.3-5.5z"/>
+            <path d="M41 23V12m0 4.5c0-6 10-6 10 0V23"/>
+            <path d="M57 12v6.5c0 6 10 6 10 0V12m0 6v5"/>
+            <path d="m72 12 5 11 5-11"/>
+            <path d="M87 12v11m0-16v.2"/>
+            <path d="m92 12 10 11m0-11L92 23"/>
+          </g>
+        </defs>
+        <g id="ascender-symbol">
+          <path fill="currentColor" fill-rule="evenodd" d="M4 28V4h12l7 6v4l-6 6h-7v8zM10 10v4h6l2-2-2-2z"/>
+          <path d="m15 28 11-11 4 4-7 7z"/>
+        </g>
+        <use href="#ascender-lettering" transform="translate(42 1)"/>
+      </svg>
+    </h1>
     <p>Software and digital products</p>
   </header>
   <main>

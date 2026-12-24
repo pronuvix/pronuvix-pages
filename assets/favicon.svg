@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="12" fill="#14284a"/>
-  <text x="32" y="45" text-anchor="middle" fill="#f6faff" font-family="system-ui,sans-serif" font-size="40" font-weight="700">P</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32" color="#f6faff" fill="#69ddc5">
+  <title>Pronuvix</title>
+  <rect width="32" height="32" rx="6" fill="#14284a"/>
+  <g id="ascender-symbol">
+    <path fill="currentColor" fill-rule="evenodd" d="M4 28V4h12l7 6v4l-6 6h-7v8zM10 10v4h6l2-2-2-2z"/>
+    <path d="m15 28 11-11 4 4-7 7z"/>
+  </g>
 </svg>
