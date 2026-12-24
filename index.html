@@ -239,6 +239,15 @@
       .primary-action { border-color: LinkText; }
       a:focus-visible, .primary-action:focus-visible { outline-color: Highlight; }
     }
+      .product-hero { background: linear-gradient(125deg,#102b50,#174e88); color: #fff; }
+    .product-name { color: #d4e8ff; }
+    .product-name::before { display: none; }
+    .primary-action { background: #fff; color: #12365e; }
+    .primary-action:hover { background: #e2efff; }
+    .hero-art { display: grid; place-items: center; min-block-size: 0; margin-block-start: 1.5rem; }
+    .hero-art::before, .hero-art::after { display: none; }
+    .hero-art img { display: block; width: min(100%, 12rem); height: auto; border-radius: 24%; }
+    @media (min-width: 45rem) { .hero-art { margin-block-start: 0; } }
   </style>
 </head>
 <body>
@@ -271,15 +280,11 @@
     <section class="product-hero" aria-labelledby="product-heading">
       <div class="product-copy">
         <p class="product-name">Zelunvo</p>
-        <h2 id="product-heading">Personal and family finance, <span class="product-qualifier">designed for offline-first use.</span></h2>
+        <h2 id="product-heading">Your data. On your device.</h2>
         <a class="primary-action" href="https://zelunvo.com/">Discover Zelunvo</a>
       </div>
-      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-art"><img src="https://zelunvo.com/assets/brand-icon.svg" width="512" height="512" alt="Zelunvo logo"></div>
     </section>
-    <ul class="secondary-links" role="list">
-      <li><a href="https://pronuvix.github.io/zelunvo/privacy/en/">Privacy policy</a></li>
-      <li><a href="https://pronuvix.github.io/zelunvo/support/">Support</a></li>
-    </ul>
   </main>
   <footer><small>Pronuvix</small></footer>
 </body>
